@@ -1,0 +1,191 @@
+{
+  "perfil": {
+    "nombre": "Luis Anthony Romero Padilla",
+    "iniciales": "LR",
+    "rol": "Software Engineer · AI Enthusiast",
+    "titulo": "Estudiante de Ciencia de la Computación",
+    "ubicacion": "Lima, Perú",
+    "nivel_ingles": "Inglés B2 (Duolingo 105)",
+    "disponible": true,
+    "disponible_texto": "Disponible para prácticas 2026"
+  },
+
+  "hero": {
+    "saludo": "Hola, soy",
+    "nombre": "Luis Anthony",
+    "apellido": "Romero Padilla",
+    "subtitulo": "Estudiante de Ciencia de la Computación",
+    "descripcion": "Construyendo soluciones con código e inteligencia artificial.",
+    "cta_primario": "Ver mis proyectos",
+    "cta_secundario": "Descargar CV"
+  },
+
+  "stats": [
+    { "valor": "3+", "etiqueta": "Años de formación" },
+    { "valor": "8+", "etiqueta": "Proyectos" },
+    { "valor": "AI & Full Stack", "etiqueta": "Enfoque" },
+    { "valor": "B2", "etiqueta": "Inglés" }
+  ],
+
+  "sobre_mi": {
+    "parrafos": [
+      "Soy estudiante de Ciencia de la Computación en UTEC, becario por mérito (Beca 18) y parte del tercio superior. Me apasiona el desarrollo de software y la inteligencia artificial.",
+      "Me enfoco en construir sistemas bien estructurados: desde motores de búsqueda y bases de datos desde cero hasta agentes de IA. Busco una práctica profesional donde aportar valor y seguir creciendo."
+    ],
+    "cualidades": ["Resiliente", "Aprendiz constante", "Trabajo en equipo", "Orientado a resultados"]
+  },
+
+  "proyectos": [
+    {
+      "nombre": "Mini-DBMS desde cero",
+      "categoria": "Bases de Datos",
+      "descripcion": "Sistema gestor de bases de datos construido desde cero: parser SQL propio, AST, buffer pool con LRU e índices B+ Tree, Extendible Hashing y R-Tree sobre almacenamiento en disco.",
+      "stack": ["Python", "FastAPI", "React", "Docker"],
+      "repo": "https://github.com/lauranagamine1/bd2-proyecto1",
+      "demo": "",
+      "destacado": true,
+      "nota_editable": "Aclara qué módulos implementaste TÚ (ej. buffer manager, un índice, integración parser-motor)."
+    },
+    {
+      "nombre": "Motor de Búsqueda Multimodal",
+      "categoria": "AI / ML",
+      "descripcion": "Motor de recuperación de información sobre texto, PDF, imágenes y audio. Combina índice invertido propio (SPIMI, TF-IDF), features SIFT/MFCC y búsqueda vectorial con pgvector + HNSW.",
+      "stack": ["Python", "pgvector", "FastAPI", "Next.js"],
+      "repo": "https://github.com/LuixRom/bd2-proyecto2",
+      "demo": "",
+      "destacado": true,
+      "nota_editable": "Acorta el README para reclutadores: qué hace → demo → stack → resultados → tu contribución."
+    },
+    {
+      "nombre": "Portfolio Agent (LangGraph)",
+      "categoria": "AI / Agentes",
+      "descripcion": "Sistema multiagente privado que crea y mantiene este portafolio: routing por tiers de modelos, workspace aislado, validaciones y aprobación humana antes de aplicar cambios.",
+      "stack": ["Python", "LangGraph", "Groq", "Claude"],
+      "repo": "https://github.com/LuixRom/portfolio-orchestrator",
+      "demo": "",
+      "destacado": true,
+      "nota_editable": "Agrega un README con la arquitectura cuando esté listo."
+    },
+    {
+      "nombre": "Compilador con chatbot",
+      "categoria": "Compiladores",
+      "descripcion": "Compilador con análisis léxico y sintáctico (tipo LR) que interpreta código a partir de imágenes, más un chatbot que responde preguntas sobre el tema.",
+      "stack": ["Python", "Parsing", "AST"],
+      "repo": "https://github.com/LuixRom/compi-5-puntos",
+      "demo": "",
+      "destacado": true,
+      "nota_editable": "Crea un README: lenguaje, gramática, fases del compilador, ejemplos y tu contribución."
+    },
+    {
+      "nombre": "Clasificación con Machine Learning",
+      "categoria": "AI / ML",
+      "descripcion": "Proyecto de Machine Learning con comparación de modelos para un problema de clasificación, pipeline de datos y evaluación de métricas.",
+      "stack": ["Python", "scikit-learn", "Pandas"],
+      "repo": "https://github.com/JorgeL2005/P2_ML",
+      "demo": "",
+      "destacado": false,
+      "nota_editable": "Elige una sola versión del repo, limpia datasets pesados y documenta problema/métricas."
+    },
+    {
+      "nombre": "E-commerce Cloud",
+      "categoria": "Cloud / Full Stack",
+      "descripcion": "Plataforma de comercio electrónico con arquitectura en la nube: servicios desacoplados, base de datos y despliegue.",
+      "stack": ["React", "Node.js", "AWS"],
+      "repo": "https://github.com/MarcoMadridG27/ecommerce-cloud-project",
+      "demo": "",
+      "destacado": false
+    },
+    {
+      "nombre": "MarketExchange",
+      "categoria": "Full Stack",
+      "descripcion": "Plataforma de economía circular con un sistema de trueques entre usuarios.",
+      "stack": ["React", "Node.js"],
+      "repo": "https://github.com/hanksvi/Market-Exchange-Final",
+      "demo": "",
+      "destacado": false
+    },
+    {
+      "nombre": "Web Corporativa (Activa)",
+      "categoria": "Frontend",
+      "descripcion": "Sitio web de presentación para una empresa, responsive y con animaciones. Actualmente desplegado.",
+      "stack": ["Next.js", "React", "Tailwind"],
+      "repo": "https://github.com/LuixRom/web-online",
+      "demo": "",
+      "destacado": false
+    }
+  ],
+
+  "experiencia": [
+    {
+      "puesto": "Desarrollador Frontend",
+      "empresa": "Activa Eventos Empresariales / BioActiva",
+      "modalidad": "Remoto",
+      "periodo": "Marzo 2026 – Actualidad",
+      "descripcion": "Desarrollo del frontend del CRM comercial de BioActiva y del sitio corporativo. Stack moderno (Next.js, React, TypeScript, Tailwind, React Query, Zustand) con formularios tipados, gráficos y testing (Jest, Playwright).",
+      "tecnologias": ["Next.js", "React", "TypeScript", "Tailwind", "Testing"],
+      "nota_editable": "Especifica TU contribución concreta: componentes, módulos, integraciones y bugs resueltos."
+    },
+    {
+      "puesto": "Desarrollador – Proyectos Universitarios",
+      "empresa": "UTEC",
+      "modalidad": "Lima, Perú",
+      "periodo": "2024 – 2025",
+      "descripcion": "Proyectos académicos: tienda online con backend en AWS, modelos de Machine Learning (clasificación oncológica, detección de emociones con CNN) y plataforma de economía circular.",
+      "tecnologias": ["Python", "React", "AWS", "Machine Learning"]
+    }
+  ],
+
+  "educacion": [
+    {
+      "institucion": "Universidad de Ingeniería y Tecnología (UTEC)",
+      "titulo": "Bachiller en Ciencia de la Computación",
+      "periodo": "2023 – 2028",
+      "estado": "En curso",
+      "detalle": "Becario por mérito académico (Beca 18). Tercio superior con mención en rendimiento académico.",
+      "nota_editable": "Ajusta el año de inicio si no es 2023."
+    },
+    {
+      "institucion": "I.E. Alfredo Rebaza Acosta",
+      "titulo": "Educación Secundaria",
+      "periodo": "2021",
+      "estado": "Egresado",
+      "detalle": "Excelente rendimiento académico. Cuadro de Mérito – Top 10 de la promoción."
+    }
+  ],
+
+  "tech_stack": [
+    { "nombre": "React", "categoria": "Frontend", "nivel": "Avanzado", "proyectos": 5 },
+    { "nombre": "Next.js", "categoria": "Frontend", "nivel": "Avanzado", "proyectos": 4 },
+    { "nombre": "TypeScript", "categoria": "Lenguaje", "nivel": "Avanzado", "proyectos": 3 },
+    { "nombre": "Python", "categoria": "Lenguaje", "nivel": "Avanzado", "proyectos": 6 },
+    { "nombre": "Node.js", "categoria": "Backend", "nivel": "Intermedio-Avanzado", "proyectos": 3 },
+    { "nombre": "PostgreSQL", "categoria": "Base de Datos", "nivel": "Avanzado", "proyectos": 3 },
+    { "nombre": "FastAPI", "categoria": "Backend", "nivel": "Intermedio", "proyectos": 3 },
+    { "nombre": "Tailwind CSS", "categoria": "Frontend", "nivel": "Avanzado", "proyectos": 4 },
+    { "nombre": "AWS", "categoria": "Cloud", "nivel": "Básico-Intermedio", "proyectos": 2 },
+    { "nombre": "Docker", "categoria": "DevOps", "nivel": "Intermedio", "proyectos": 2 },
+    { "nombre": "Git", "categoria": "Herramienta", "nivel": "Avanzado", "proyectos": 11 },
+    { "nombre": "Java", "categoria": "Lenguaje", "nivel": "Intermedio", "proyectos": 1 },
+    { "nombre": "C++", "categoria": "Lenguaje", "nivel": "Intermedio", "proyectos": 2 }
+  ],
+
+  "certificaciones": [
+    { "nombre": "Machine Learning con Python", "emisor": "CTIC UNI (Programa PIT)", "anio": 2025, "detalle": "16 horas", "url": "" },
+    { "nombre": "Aspire Leaders Program", "emisor": "Aspire Institute · Harvard", "anio": 2025, "detalle": "40 horas", "url": "" },
+    { "nombre": "Foundation: Introduction to Deep Agents", "emisor": "LangChain Academy", "anio": 2026, "detalle": "", "url": "" },
+    { "nombre": "Duolingo English Test — B2", "emisor": "Duolingo", "anio": 2026, "detalle": "Score 105/160", "url": "" },
+    { "nombre": "Voluntariado", "emisor": "Banco de Alimentos Perú", "anio": 2025, "detalle": "", "url": "" }
+  ],
+
+  "contacto": {
+    "email": "luisromero.dev@gmail.com",
+    "ubicacion": "Lima, Perú",
+    "mensaje": "¿Tienes una oportunidad o quieres colaborar en un proyecto? Hablemos."
+  },
+
+  "redes": {
+    "github": "https://github.com/LuixRom",
+    "linkedin": "https://linkedin.com/in/luis-anthony-romero-padilla-55bb22318",
+    "email": "mailto:luisromero.dev@gmail.com"
+  }
+}
