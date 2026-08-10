@@ -1,26 +1,339 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #090b10;
+  --surface: #11151d;
+  --surface-elevated: #151a24;
+  --border: #202838;
+
+  --foreground: #f5f7fa;
+  --muted: #9ca7b8;
+  --subtle: #667085;
+
+  --primary: #8b5cf6;
+  --primary-hover: #a78bfa;
+  --secondary: #e879f9;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+@media (min-width: 1024px) {
+  html {
+    scroll-padding-top: 32px;
   }
 }
 
 body {
-  background: var(--background);
+  margin: 0;
+  background:
+    radial-gradient(
+      circle at 50% -10%,
+      rgba(139, 92, 246, 0.1),
+      transparent 32rem
+    ),
+    var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.35);
+  color: #ffffff;
+}
+
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+  outline: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.portfolio-panel {
+  border: 1px solid rgba(32, 40, 56, 0.9);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(17, 21, 29, 0.96),
+      rgba(9, 11, 16, 0.96)
+    );
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.2),
+    inset 0 1px rgba(255, 255, 255, 0.02);
+}
+
+.portfolio-grid {
+  background-image:
+    linear-gradient(rgba(139, 92, 246, 0.035) 1px, transparent 1px),
+    linear-gradient(
+      90deg,
+      rgba(139, 92, 246, 0.035) 1px,
+      transparent 1px
+    );
+  background-size: 44px 44px;
+  mask-image: linear-gradient(to bottom, black, transparent 90%);
+  -webkit-mask-image: linear-gradient(to bottom, black, transparent 90%);
+}
+
+.text-gradient {
+  background: linear-gradient(
+    100deg,
+    #a78bfa,
+    #8b5cf6 50%,
+    #e879f9
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.soft-glow {
+  box-shadow: 0 0 70px rgba(139, 92, 246, 0.12);
+}
+
+/* =========================================================
+   Imagen ASCII con efecto glitch
+   ========================================================= */
+
+.glitch-ascii-layer {
+  pointer-events: none;
+  user-select: none;
+  white-space: pre;
+  text-align: left;
+  transform-origin: center;
+  filter: brightness(1.35) contrast(1.3);
+  will-change: transform, clip-path, opacity;
+}
+
+.glitch-ascii-layer-one {
+  text-shadow:
+    -2px 0 0 rgba(232, 121, 249, 0.8),
+    0 0 8px rgba(232, 121, 249, 0.25);
+}
+
+.glitch-ascii-layer-two {
+  text-shadow:
+    2px 0 0 rgba(139, 92, 246, 0.9),
+    0 0 10px rgba(139, 92, 246, 0.35);
+}
+
+.glitch-ascii:hover .glitch-ascii-layer-one {
+  animation: glitch-ascii-one 3s infinite steps(1);
+}
+
+.glitch-ascii:hover .glitch-ascii-layer-two {
+  animation: glitch-ascii-two 3s infinite steps(1);
+}
+
+@keyframes glitch-ascii-one {
+  0%,
+  88%,
+  100% {
+    transform: translate(0);
+    clip-path: inset(0);
+  }
+
+  90% {
+    transform: translate(-3px, 1px);
+    clip-path: inset(8% 0 67% 0);
+  }
+
+  92% {
+    transform: translate(3px, -1px);
+    clip-path: inset(45% 0 31% 0);
+  }
+
+  94% {
+    transform: translate(-2px, 0);
+    clip-path: inset(71% 0 8% 0);
+  }
+}
+
+@keyframes glitch-ascii-two {
+  0%,
+  86%,
+  100% {
+    transform: translate(0);
+    clip-path: inset(0);
+  }
+
+  88% {
+    transform: translate(3px, -1px);
+    clip-path: inset(16% 0 58% 0);
+  }
+
+  91% {
+    transform: translate(-3px, 1px);
+    clip-path: inset(52% 0 22% 0);
+  }
+
+  93% {
+    transform: translate(2px, 0);
+    clip-path: inset(76% 0 5% 0);
+  }
+}
+
+/* =========================================================
+   Foto de perfil — flip 3D periódico
+   ========================================================= */
+
+.avatar-flip-wrap {
+  perspective: 900px;
+}
+
+.avatar-flip {
+  animation: avatar-flip 11s ease-in-out infinite;
+}
+
+@keyframes avatar-flip {
+  0%,
+  82%,
+  100% {
+    transform: rotateY(0deg);
+  }
+
+  90% {
+    transform: rotateY(180deg);
+  }
+
+  97% {
+    transform: rotateY(360deg);
+  }
+}
+
+/* =========================================================
+   Tech Stack — corriente recorriendo los íconos en secuencia
+   ========================================================= */
+
+.tech-icon-pulse {
+  animation: tech-icon-pulse 8s ease-in-out infinite;
+  animation-delay: var(--pulse-delay, 0s);
+}
+
+@keyframes tech-icon-pulse {
+  0%,
+  90%,
+  100% {
+    background-color: rgba(139, 92, 246, 0.1);
+    color: #a78bfa;
+    box-shadow: 0 0 0 rgba(139, 92, 246, 0);
+    transform: scale(1);
+  }
+
+  95% {
+    background-color: rgba(232, 121, 249, 0.3);
+    color: #e879f9;
+    box-shadow: 0 0 22px rgba(232, 121, 249, 0.55);
+    transform: scale(1.12);
+  }
+}
+
+/* =========================================================
+   Certificaciones — pulso suave periódico
+   ========================================================= */
+
+.cert-icon-pulse {
+  animation: cert-icon-pulse 10s ease-in-out infinite;
+  animation-delay: var(--pulse-delay, 0s);
+}
+
+@keyframes cert-icon-pulse {
+  0%,
+  92%,
+  100% {
+    box-shadow: 0 0 0 rgba(139, 92, 246, 0);
+    background-color: rgba(139, 92, 246, 0.1);
+  }
+
+  96% {
+    box-shadow: 0 0 16px rgba(139, 92, 246, 0.45);
+    background-color: rgba(139, 92, 246, 0.22);
+  }
+}
+
+/* =========================================================
+   Hero — barrido de luz periódico ("corriente" recorriendo la escena)
+   ========================================================= */
+
+.hero-current-sweep {
+  pointer-events: none;
+  -webkit-mask-image: url("/hero-workspace-cutout.webp");
+  mask-image: url("/hero-workspace-cutout.webp");
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  background: linear-gradient(
+    100deg,
+    transparent 42%,
+    rgba(232, 121, 249, 0.55) 48%,
+    rgba(255, 255, 255, 0.9) 50%,
+    rgba(139, 92, 246, 0.55) 52%,
+    transparent 58%
+  );
+  background-size: 320% 320%;
+  background-position: -130% 0%;
+  mix-blend-mode: screen;
+  opacity: 0;
+  animation: hero-sweep 9s ease-in-out infinite;
+}
+
+@keyframes hero-sweep {
+  0%,
+  70% {
+    background-position: -130% 0%;
+    opacity: 0;
+  }
+
+  74% {
+    opacity: 1;
+  }
+
+  86% {
+    background-position: 130% 0%;
+    opacity: 1;
+  }
+
+  92%,
+  100% {
+    background-position: 130% 0%;
+    opacity: 0;
+  }
+}
+
+/* =========================================================
+   Accesibilidad: reducir movimiento
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .glitch-ascii:hover .glitch-ascii-layer-one,
+  .glitch-ascii:hover .glitch-ascii-layer-two {
+    animation: none;
+  }
 }

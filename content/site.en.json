@@ -1,0 +1,259 @@
+{
+  "perfil": {
+    "nombre": "Luis Anthony Romero Padilla",
+    "iniciales": "LR",
+    "rol": "Software Engineer · AI Enthusiast",
+    "titulo": "Computer Science Student",
+    "ubicacion": "Lima, Peru",
+    "nivel_ingles": "English B2 (Duolingo 105)",
+    "disponible": true,
+    "disponible_texto": "Available for internships 2026"
+  },
+
+  "hero": {
+    "saludo": "Hi, I'm",
+    "nombre": "Luis Anthony",
+    "apellido": "Romero Padilla",
+    "subtitulo": "Computer Science Student",
+    "descripcion": "Building solutions with code and artificial intelligence.",
+    "cta_primario": "View my projects"
+  },
+
+  "stats": [
+    { "valor": "3+", "etiqueta": "Years of training" },
+    { "valor": "8+", "etiqueta": "Projects" },
+    { "valor": "AI & Full Stack", "etiqueta": "Focus" },
+    { "valor": "B2", "etiqueta": "English" }
+  ],
+
+  "sobre_mi": {
+    "parrafos": [
+      "I'm a Computer Science student at UTEC, a merit scholarship recipient (Beca 18), and part of the top academic third. I'm passionate about software development and artificial intelligence.",
+      "I focus on building well-structured systems: from search engines and databases built from scratch to AI agents. I'm looking for an internship where I can add value and keep growing."
+    ],
+    "cualidades": ["Resilient", "Constant learner", "Team player", "Results-driven"]
+  },
+
+  "proyectos": [
+    {
+      "nombre": "Commercial CRM – Bioactiva",
+      "categoria": "Frontend",
+      "descripcion": "Commercial CRM for Bioactiva built with a team under the SCRUM methodology: lead scoring, sales pipeline, and real-time metrics dashboards. I built the frontend (Next.js, React, TypeScript, Tailwind) alongside an 8-person team, with Jest and Playwright testing.",
+      "stack": ["Next.js", "React", "TypeScript", "Tailwind"],
+      "repo": "https://github.com/Bioactiva-Development/Front-Bioactiva",
+      "demo": "",
+      "destacado": true
+    },
+    {
+      "nombre": "MarketExchange",
+      "categoria": "Full Stack",
+      "descripcion": "Bartering platform to exchange items between users with no money involved: trade proposals, real-time chat (WebSocket/STOMP), a reputation system, and a moderation panel. Spring Boot backend with 230+ tests, deployed on Render and Vercel with PostgreSQL on Supabase.",
+      "stack": ["Spring Boot", "React", "TypeScript", "PostgreSQL"],
+      "repo": "https://github.com/LuixRom/market-exchange",
+      "demo": "https://market-exchange-frontend.vercel.app",
+      "destacado": true
+    },
+    {
+      "nombre": "Multimodal Retrieval and Search System",
+      "categoria": "AI / ML",
+      "descripcion": "Project 2 for Databases 2: a multimodal retrieval engine (text, image, and audio) built on a shared Split → Extractor → Codebook → Inverted Index architecture. Compares the custom implementation (SPIMI, SIFT/RootSIFT, MFCC) against PostgreSQL — GIN for text, pgvector + HNSW for image/audio — with latency, precision, and recall benchmarks at scales up to 100K documents.",
+      "stack": ["Python", "FastAPI", "pgvector", "Docker"],
+      "repo": "https://github.com/LuixRom/bd2-proyecto2",
+      "demo": "",
+      "destacado": true
+    },
+    {
+      "nombre": "Mini-DBMS from scratch",
+      "categoria": "Databases",
+      "descripcion": "Database management system built from scratch: custom SQL parser, AST, LRU buffer pool, and B+ Tree, Extendible Hashing and R-Tree indexes on disk storage.",
+      "stack": ["Python", "FastAPI", "React", "Docker"],
+      "repo": "https://github.com/lauranagamine1/bd2-proyecto1",
+      "demo": "",
+      "destacado": false,
+      "nota_editable": "Clarify which modules YOU implemented (e.g. buffer manager, an index, parser-engine integration)."
+    },
+    {
+      "nombre": "Portfolio Agent (LangGraph)",
+      "categoria": "AI / Agents",
+      "descripcion": "Multi-agent system on LangGraph that edits this portfolio autonomously but under supervision: classifies the instruction, escalates between models (Groq and Claude) based on complexity, drafts the proposal in an isolated workspace, validates it deterministically, and waits for human approval before applying the change.",
+      "stack": ["Python", "LangGraph", "Groq", "Claude"],
+      "repo": "https://github.com/LuixRom/portfolio-orchestrator",
+      "demo": "",
+      "destacado": false
+    },
+    {
+      "nombre": "Compiler with chatbot",
+      "categoria": "Compilers",
+      "descripcion": "Compiler with lexical and syntax analysis (LR-type) that interprets code from images, plus a chatbot that answers questions about the topic.",
+      "stack": ["Python", "Parsing", "AST"],
+      "repo": "https://github.com/LuixRom/compi-5-puntos",
+      "demo": "",
+      "destacado": false,
+      "nota_editable": "Create a README: language, grammar, compiler phases, examples and your contribution."
+    },
+    {
+      "nombre": "Machine Learning Classification",
+      "categoria": "AI / ML",
+      "descripcion": "Machine Learning project comparing models for a classification problem, with a data pipeline and metrics evaluation.",
+      "stack": ["Python", "scikit-learn", "Pandas"],
+      "repo": "https://github.com/JorgeL2005/P2_ML",
+      "demo": "",
+      "destacado": false,
+      "nota_editable": "Pick a single version of the repo, clean up heavy datasets and document the problem/metrics."
+    },
+    {
+      "nombre": "E-commerce Cloud",
+      "categoria": "Cloud / Full Stack",
+      "descripcion": "E-commerce platform with a cloud architecture: decoupled services, database and deployment.",
+      "stack": ["React", "Node.js", "AWS"],
+      "repo": "https://github.com/MarcoMadridG27/ecommerce-cloud-project",
+      "demo": "",
+      "destacado": false
+    },
+    {
+      "nombre": "Corporate Website (Activa)",
+      "categoria": "Frontend",
+      "descripcion": "Presentation website for a company, responsive and with animations. Currently deployed.",
+      "stack": ["Next.js", "React", "Tailwind"],
+      "repo": "https://github.com/LuixRom/web-online",
+      "demo": "",
+      "destacado": false
+    }
+  ],
+
+  "experiencia": [
+    {
+      "puesto": "Frontend Developer",
+      "empresa": "Activa Eventos Empresariales / BioActiva",
+      "modalidad": "Remote",
+      "periodo": "March 2026 – Present",
+      "descripcion": "Frontend development for BioActiva's commercial CRM and the corporate site. Modern stack (Next.js, React, TypeScript, Tailwind, React Query, Zustand) with typed forms, charts and testing (Jest, Playwright).",
+      "tecnologias": ["Next.js", "React", "TypeScript", "Tailwind", "Testing"],
+      "nota_editable": "Specify YOUR concrete contribution: components, modules, integrations and bugs fixed."
+    },
+    {
+      "puesto": "Developer – University Projects",
+      "empresa": "UTEC",
+      "modalidad": "Lima, Peru",
+      "periodo": "2024 – 2025",
+      "descripcion": "Academic projects: an online store with an AWS backend, Machine Learning models (oncology classification, emotion detection with CNN), and a circular economy platform.",
+      "tecnologias": ["Python", "React", "AWS", "Machine Learning"]
+    }
+  ],
+
+  "educacion": [
+    {
+      "id": "utec",
+      "institucion": "Universidad de Ingeniería y Tecnología (UTEC)",
+      "titulo": "B.Sc. in Computer Science",
+      "periodo": "2023 – 2028",
+      "estado": "In progress",
+      "detalle": "Academic merit scholarship recipient (Beca 18). Top academic third with honorable mention.",
+      "nota_editable": "Adjust the start year if it isn't 2023."
+    },
+    {
+      "id": "colegio",
+      "institucion": "I.E. Alfredo Rebaza Acosta",
+      "titulo": "High School Diploma",
+      "periodo": "2021",
+      "estado": "Graduated",
+      "detalle": "Excellent academic performance. Honor Roll – Top 10 of the class."
+    }
+  ],
+
+  "tech_stack": [
+    { "nombre": "React", "categoria": "Frontend", "nivel": "Advanced", "proyectos": 5 },
+    { "nombre": "Next.js", "categoria": "Frontend", "nivel": "Advanced", "proyectos": 4 },
+    { "nombre": "TypeScript", "categoria": "Language", "nivel": "Advanced", "proyectos": 3 },
+    { "nombre": "Python", "categoria": "Language", "nivel": "Advanced", "proyectos": 6 },
+    { "nombre": "Node.js", "categoria": "Backend", "nivel": "Intermediate-Advanced", "proyectos": 3 },
+    { "nombre": "PostgreSQL", "categoria": "Database", "nivel": "Advanced", "proyectos": 3 },
+    { "nombre": "FastAPI", "categoria": "Backend", "nivel": "Intermediate", "proyectos": 3 },
+    { "nombre": "Tailwind CSS", "categoria": "Frontend", "nivel": "Advanced", "proyectos": 4 },
+    { "nombre": "AWS", "categoria": "Cloud", "nivel": "Basic-Intermediate", "proyectos": 2 },
+    { "nombre": "Docker", "categoria": "DevOps", "nivel": "Intermediate", "proyectos": 2 },
+    { "nombre": "Git", "categoria": "Tool", "nivel": "Advanced", "proyectos": 11 },
+    { "nombre": "Java", "categoria": "Language", "nivel": "Intermediate", "proyectos": 1 },
+    { "nombre": "C++", "categoria": "Language", "nivel": "Intermediate", "proyectos": 2 }
+  ],
+
+  "certificaciones": [
+    { "nombre": "Machine Learning with Python", "emisor": "CTIC UNI (PIT Program)", "anio": 2025, "detalle": "16 hours", "url": "/certificados/uni.pdf" },
+    { "nombre": "Aspire Leaders Program", "emisor": "Aspire Institute · Harvard", "anio": 2025, "detalle": "40 hours", "url": "/certificados/aspire.pdf" },
+    { "nombre": "Foundation: Introduction to Deep Agents", "emisor": "LangChain Academy", "anio": 2026, "detalle": "", "url": "/certificados/deep.pdf" },
+    { "nombre": "Duolingo English Test — B2", "emisor": "Duolingo", "anio": 2026, "detalle": "Score 105/160", "url": "/certificados/duolingo-english-test.pdf" },
+    { "nombre": "Volunteering", "emisor": "Banco de Alimentos Perú", "anio": 2025, "detalle": "", "url": "/certificados/banco.pdf" }
+  ],
+
+  "contacto": {
+    "email": "luisromero.dev@gmail.com",
+    "ubicacion": "Lima, Peru",
+    "mensaje": "Have an opportunity or want to collaborate on a project? Let's talk."
+  },
+
+  "redes": {
+    "github": "https://github.com/LuixRom",
+    "linkedin": "https://linkedin.com/in/luis-anthony-romero-padilla-55bb22318",
+    "email": "mailto:luisromero.dev@gmail.com"
+  },
+
+  "ui": {
+    "hero": {
+      "cvEspanol": "CV in Spanish",
+      "cvIngles": "CV in English"
+    },
+    "nav": {
+      "principal": "Main navigation",
+      "inicio": "Home",
+      "sobreMi": "About Me",
+      "proyectos": "Projects",
+      "experiencia": "Experience",
+      "educacion": "Education",
+      "techStack": "Tech Stack",
+      "certificaciones": "Certifications",
+      "contacto": "Contact"
+    },
+    "menu": {
+      "abrir": "Open menu",
+      "cerrar": "Close menu",
+      "status": "status"
+    },
+    "secciones": {
+      "sobreMi": "About Me",
+      "proyectos": "Featured Projects",
+      "experiencia": "Experience",
+      "educacion": "Education",
+      "techStack": "Tech Stack",
+      "certificaciones": "Certifications",
+      "contacto": "Contact",
+      "contactoDescripcion": "Let's connect and build something useful."
+    },
+    "proyectos": {
+      "verTodos": "View all →",
+      "verProyecto": "View project",
+      "codigo": "Code",
+      "vistaPrevia": "Preview coming soon",
+      "vistaPreviaDe": "Preview of",
+      "repositorioDe": "Repository for"
+    },
+    "techStack": {
+      "proyecto": "project",
+      "proyectos": "projects"
+    },
+    "certificaciones": {
+      "verificado": "Verified",
+      "verCertificado": "View certificate"
+    },
+    "contacto": {
+      "enviarMensaje": "Send a message",
+      "tiempoRespuesta": "I usually reply within 24 hours.",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "correo": "Email"
+    },
+    "footer": {
+      "copyright": "© 2026 Luis Anthony Romero Padilla.",
+      "construido": "Built with Next.js and a lot of code."
+    }
+  }
+}

@@ -16,8 +16,7 @@
     "apellido": "Romero Padilla",
     "subtitulo": "Estudiante de Ciencia de la Computación",
     "descripcion": "Construyendo soluciones con código e inteligencia artificial.",
-    "cta_primario": "Ver mis proyectos",
-    "cta_secundario": "Descargar CV"
+    "cta_primario": "Ver mis proyectos"
   },
 
   "stats": [
@@ -37,34 +36,50 @@
 
   "proyectos": [
     {
+      "nombre": "CRM Comercial – Bioactiva",
+      "categoria": "Frontend",
+      "descripcion": "CRM comercial para Bioactiva desarrollado en equipo bajo metodología SCRUM: gestión de leads con scoring, pipeline comercial y dashboards con métricas en tiempo real. Desarrollé el frontend (Next.js, React, TypeScript, Tailwind) junto a un equipo de 8 personas, con testing en Jest y Playwright.",
+      "stack": ["Next.js", "React", "TypeScript", "Tailwind"],
+      "repo": "https://github.com/Bioactiva-Development/Front-Bioactiva",
+      "demo": "",
+      "destacado": true
+    },
+    {
+      "nombre": "MarketExchange",
+      "categoria": "Full Stack",
+      "descripcion": "Plataforma de trueque para intercambiar artículos entre usuarios sin dinero de por medio: propuestas de intercambio, chat en tiempo real (WebSocket/STOMP), sistema de reputación y panel de moderación. Backend en Spring Boot con más de 230 tests, desplegado en Render y Vercel con PostgreSQL en Supabase.",
+      "stack": ["Spring Boot", "React", "TypeScript", "PostgreSQL"],
+      "repo": "https://github.com/LuixRom/market-exchange",
+      "demo": "https://market-exchange-frontend.vercel.app",
+      "destacado": true
+    },
+    {
+      "nombre": "Sistema Multimodal de Recuperación y Búsqueda",
+      "categoria": "AI / ML",
+      "descripcion": "Proyecto 2 de Base de Datos 2: motor de recuperación multimodal (texto, imagen y audio) con una arquitectura común Split → Extractor → Codebook → Índice Invertido. Compara la implementación propia (SPIMI, SIFT/RootSIFT, MFCC) contra PostgreSQL —GIN para texto, pgvector + HNSW para imagen/audio— con benchmarks de latencia, precisión y recall en escalas de hasta 100K documentos.",
+      "stack": ["Python", "FastAPI", "pgvector", "Docker"],
+      "repo": "https://github.com/LuixRom/bd2-proyecto2",
+      "demo": "",
+      "destacado": true
+    },
+    {
       "nombre": "Mini-DBMS desde cero",
       "categoria": "Bases de Datos",
       "descripcion": "Sistema gestor de bases de datos construido desde cero: parser SQL propio, AST, buffer pool con LRU e índices B+ Tree, Extendible Hashing y R-Tree sobre almacenamiento en disco.",
       "stack": ["Python", "FastAPI", "React", "Docker"],
       "repo": "https://github.com/lauranagamine1/bd2-proyecto1",
       "demo": "",
-      "destacado": true,
+      "destacado": false,
       "nota_editable": "Aclara qué módulos implementaste TÚ (ej. buffer manager, un índice, integración parser-motor)."
-    },
-    {
-      "nombre": "Motor de Búsqueda Multimodal",
-      "categoria": "AI / ML",
-      "descripcion": "Motor de recuperación de información sobre texto, PDF, imágenes y audio. Combina índice invertido propio (SPIMI, TF-IDF), features SIFT/MFCC y búsqueda vectorial con pgvector + HNSW.",
-      "stack": ["Python", "pgvector", "FastAPI", "Next.js"],
-      "repo": "https://github.com/LuixRom/bd2-proyecto2",
-      "demo": "",
-      "destacado": true,
-      "nota_editable": "Acorta el README para reclutadores: qué hace → demo → stack → resultados → tu contribución."
     },
     {
       "nombre": "Portfolio Agent (LangGraph)",
       "categoria": "AI / Agentes",
-      "descripcion": "Sistema multiagente privado que crea y mantiene este portafolio: routing por tiers de modelos, workspace aislado, validaciones y aprobación humana antes de aplicar cambios.",
+      "descripcion": "Sistema multiagente sobre LangGraph que edita este portafolio de forma autónoma pero supervisada: clasifica la instrucción, escala entre modelos (Groq y Claude) según la complejidad, genera la propuesta en un workspace aislado, la valida de forma determinista y espera aprobación humana antes de aplicar el cambio.",
       "stack": ["Python", "LangGraph", "Groq", "Claude"],
       "repo": "https://github.com/LuixRom/portfolio-orchestrator",
       "demo": "",
-      "destacado": true,
-      "nota_editable": "Agrega un README con la arquitectura cuando esté listo."
+      "destacado": false
     },
     {
       "nombre": "Compilador con chatbot",
@@ -73,7 +88,7 @@
       "stack": ["Python", "Parsing", "AST"],
       "repo": "https://github.com/LuixRom/compi-5-puntos",
       "demo": "",
-      "destacado": true,
+      "destacado": false,
       "nota_editable": "Crea un README: lenguaje, gramática, fases del compilador, ejemplos y tu contribución."
     },
     {
@@ -92,15 +107,6 @@
       "descripcion": "Plataforma de comercio electrónico con arquitectura en la nube: servicios desacoplados, base de datos y despliegue.",
       "stack": ["React", "Node.js", "AWS"],
       "repo": "https://github.com/MarcoMadridG27/ecommerce-cloud-project",
-      "demo": "",
-      "destacado": false
-    },
-    {
-      "nombre": "MarketExchange",
-      "categoria": "Full Stack",
-      "descripcion": "Plataforma de economía circular con un sistema de trueques entre usuarios.",
-      "stack": ["React", "Node.js"],
-      "repo": "https://github.com/hanksvi/Market-Exchange-Final",
       "demo": "",
       "destacado": false
     },
@@ -137,6 +143,7 @@
 
   "educacion": [
     {
+      "id": "utec",
       "institucion": "Universidad de Ingeniería y Tecnología (UTEC)",
       "titulo": "Bachiller en Ciencia de la Computación",
       "periodo": "2023 – 2028",
@@ -145,6 +152,7 @@
       "nota_editable": "Ajusta el año de inicio si no es 2023."
     },
     {
+      "id": "colegio",
       "institucion": "I.E. Alfredo Rebaza Acosta",
       "titulo": "Educación Secundaria",
       "periodo": "2021",
@@ -170,11 +178,11 @@
   ],
 
   "certificaciones": [
-    { "nombre": "Machine Learning con Python", "emisor": "CTIC UNI (Programa PIT)", "anio": 2025, "detalle": "16 horas", "url": "" },
-    { "nombre": "Aspire Leaders Program", "emisor": "Aspire Institute · Harvard", "anio": 2025, "detalle": "40 horas", "url": "" },
-    { "nombre": "Foundation: Introduction to Deep Agents", "emisor": "LangChain Academy", "anio": 2026, "detalle": "", "url": "" },
-    { "nombre": "Duolingo English Test — B2", "emisor": "Duolingo", "anio": 2026, "detalle": "Score 105/160", "url": "" },
-    { "nombre": "Voluntariado", "emisor": "Banco de Alimentos Perú", "anio": 2025, "detalle": "", "url": "" }
+    { "nombre": "Machine Learning con Python", "emisor": "CTIC UNI (Programa PIT)", "anio": 2025, "detalle": "16 horas", "url": "/certificados/uni.pdf" },
+    { "nombre": "Aspire Leaders Program", "emisor": "Aspire Institute · Harvard", "anio": 2025, "detalle": "40 horas", "url": "/certificados/aspire.pdf" },
+    { "nombre": "Foundation: Introduction to Deep Agents", "emisor": "LangChain Academy", "anio": 2026, "detalle": "", "url": "/certificados/deep.pdf" },
+    { "nombre": "Duolingo English Test — B2", "emisor": "Duolingo", "anio": 2026, "detalle": "Score 105/160", "url": "/certificados/duolingo-english-test.pdf" },
+    { "nombre": "Voluntariado", "emisor": "Banco de Alimentos Perú", "anio": 2025, "detalle": "", "url": "/certificados/banco.pdf" }
   ],
 
   "contacto": {
@@ -187,5 +195,65 @@
     "github": "https://github.com/LuixRom",
     "linkedin": "https://linkedin.com/in/luis-anthony-romero-padilla-55bb22318",
     "email": "mailto:luisromero.dev@gmail.com"
+  },
+
+  "ui": {
+    "hero": {
+      "cvEspanol": "CV en Español",
+      "cvIngles": "CV en Inglés"
+    },
+    "nav": {
+      "principal": "Navegación principal",
+      "inicio": "Inicio",
+      "sobreMi": "Sobre mí",
+      "proyectos": "Proyectos",
+      "experiencia": "Experiencia",
+      "educacion": "Educación",
+      "techStack": "Tech Stack",
+      "certificaciones": "Certificaciones",
+      "contacto": "Contacto"
+    },
+    "menu": {
+      "abrir": "Abrir menú",
+      "cerrar": "Cerrar menú",
+      "status": "status"
+    },
+    "secciones": {
+      "sobreMi": "Sobre mí",
+      "proyectos": "Proyectos destacados",
+      "experiencia": "Experiencia",
+      "educacion": "Educación",
+      "techStack": "Tech Stack",
+      "certificaciones": "Certificaciones",
+      "contacto": "Contacto",
+      "contactoDescripcion": "Conectemos y construyamos algo útil."
+    },
+    "proyectos": {
+      "verTodos": "Ver todos →",
+      "verProyecto": "Ver proyecto",
+      "codigo": "Código",
+      "vistaPrevia": "Vista previa próximamente",
+      "vistaPreviaDe": "Vista previa de",
+      "repositorioDe": "Repositorio de"
+    },
+    "techStack": {
+      "proyecto": "proyecto",
+      "proyectos": "proyectos"
+    },
+    "certificaciones": {
+      "verificado": "Verificado",
+      "verCertificado": "Ver certificado"
+    },
+    "contacto": {
+      "enviarMensaje": "Enviar un mensaje",
+      "tiempoRespuesta": "Normalmente respondo en menos de 24 horas.",
+      "github": "GitHub",
+      "linkedin": "LinkedIn",
+      "correo": "Correo"
+    },
+    "footer": {
+      "copyright": "© 2026 Luis Anthony Romero Padilla.",
+      "construido": "Construido con Next.js y mucho código."
+    }
   }
 }
